@@ -326,6 +326,7 @@ strong {
     .container {
         width: 100%;
         padding: 0 10px;
+        box-sizing: border-box;
     }
     .session-header {
         flex-direction: column;
@@ -336,5 +337,42 @@ strong {
     }
     .session-title {
         font-size: 14px;
+    }
+}
+
+/* Symbolon × Liogier page: placed last so it overrides the desktop column widths */
+@media (max-width: 1024px) {
+    .symbolon-dedicated-page .liogier-text,
+    .symbolon-dedicated-page .redon-block .text-content,
+    .symbolon-dedicated-page .redon-gallery,
+    .symbolon-dedicated-page .image-content.episode-art {
+        width: 100%;
+        max-width: 100%;
+    }
+    .symbolon-dedicated-page .redon-gallery img {
+        height: auto;
+    }
+    .symbolon-dedicated-page .liogier-text img,
+    .symbolon-dedicated-page .redon-block .text-content img {
+        flex-shrink: 0;
+    }
+    .symbolon-dedicated-page > br,
+    .symbolon-dedicated-page .liogier-text > br,
+    .symbolon-dedicated-page .episode-art > br {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .symbolon-title {
+        font-size: 2.2em;
+    }
+    .partner-logos {
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+    .partner-logos img {
+        max-width: 120px;
+        max-height: 50px;
     }
 }
