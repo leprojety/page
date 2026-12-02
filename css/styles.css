@@ -9,6 +9,8 @@ body {
     padding: 0;
     background-color: #F5F5F0;
     color: #333;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 .container {
@@ -366,6 +368,20 @@ strong {
 @media (max-width: 768px) {
     .symbolon-title {
         font-size: 2.2em;
+    }
+    /* !important needed: these sizes are set inline in symbolon-liogier.html */
+    .symbolon-dedicated-page .liogier-text img,
+    .symbolon-dedicated-page .redon-block .text-content img {
+        width: 80px !important;
+        height: 80px !important;
+    }
+    .symbolon-dedicated-page .liogier-text h4,
+    .symbolon-dedicated-page .redon-block h4 {
+        font-size: 1.35em !important;
+    }
+    .symbolon-dedicated-page .session-number,
+    .symbolon-dedicated-page .session-number ~ span {
+        font-size: 19px !important;
     }
     .partner-logos {
         flex-wrap: wrap;
