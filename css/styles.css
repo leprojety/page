@@ -351,9 +351,6 @@ strong {
         width: 100%;
         max-width: 100%;
     }
-    .symbolon-dedicated-page .redon-gallery img {
-        height: auto;
-    }
     .symbolon-dedicated-page .liogier-text img,
     .symbolon-dedicated-page .redon-block .text-content img {
         flex-shrink: 0;
