@@ -57,6 +57,14 @@ main {
     margin: 0 0 2px;
 }
 
+.symbolon-title img {
+    display: block;
+    width: 460px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
 .symbolon-title-word {
     font-family: "Figtree", sans-serif;
     font-weight: 500;
