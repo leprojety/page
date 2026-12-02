@@ -182,6 +182,11 @@ main {
     height: auto;
 }
 
+/* Squarer logo: taller limit so it matches the others' visual area */
+.partner-logos img[alt="AI-PHI"] {
+    max-height: 80px;
+}
+
 /* Style des blocs de session */
 .session {
     display: flex;
@@ -387,5 +392,8 @@ strong {
     .partner-logos img {
         max-width: 120px;
         max-height: 50px;
+    }
+    .partner-logos img[alt="AI-PHI"] {
+        max-height: 57px;
     }
 }
