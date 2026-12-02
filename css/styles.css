@@ -1,5 +1,6 @@
 /* Updated styles.css */
 @import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@500&family=Instrument+Serif&display=swap');
 
 body {
     font-family: "Fira Mono", monospace;
@@ -46,6 +47,137 @@ header li {
 
 main {
     padding: 20px 0;
+}
+
+.symbolon-title {
+    text-align: center;
+    font-size: 3.1em;
+    margin: 0 0 2px;
+}
+
+.symbolon-title-word {
+    font-family: "Figtree", sans-serif;
+    font-weight: 500;
+    letter-spacing: 0;
+}
+
+.symbolon-series-word {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-left: -0.28em;
+}
+
+.symbolon-subtitle {
+    margin: 2px 0 25px;
+    text-align: center;
+    color: #555;
+    font-size: 1.15em;
+}
+
+.symbolon-dedicated-page .session {
+    margin-bottom: 35px;
+}
+
+.liogier-text {
+    width: 100%;
+    max-width: 100%;
+}
+
+.symbolon-dedicated-page .redon-block {
+    border-bottom: 0;
+}
+
+.redon-block .text-content {
+    max-width: 55%;
+}
+
+.redon-gallery {
+    width: 34%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.redon-gallery figure {
+    margin: 0;
+}
+
+.redon-gallery img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.redon-gallery figure:nth-child(1) img {
+    object-position: center 35%;
+}
+
+.redon-gallery figure:nth-child(2) img {
+    object-position: 50% 58%;
+}
+
+.redon-gallery figure:nth-child(3) img {
+    object-position: center 22%;
+}
+
+.liogier-divider,
+.liogier-redon-divider,
+.series-episodes-divider {
+    border: 0;
+    border-top: 1px solid #ccc;
+}
+
+.liogier-divider {
+    margin: 90px 0 12px;
+}
+
+.liogier-redon-divider {
+    margin: 20px 0 12px;
+}
+
+.series-episodes-divider {
+    margin: 45px 0 0;
+}
+
+.series-episodes-title {
+    margin: 8px 0 25px;
+}
+
+.episode-subtitle {
+    margin: 6px 0 18px;
+    font-size: 16px;
+    font-style: italic;
+    color: #555;
+}
+
+.episode-art-note {
+    margin-top: 24px;
+    padding-top: 14px;
+    border-top: 1px solid #ddd;
+    color: #555;
+    font-size: 0.95em;
+}
+
+.image-content.episode-art {
+    max-width: 34%;
+}
+
+.partner-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 35px 0;
+}
+
+.partner-logos img {
+    display: block;
+    width: auto;
+    max-width: 190px;
+    max-height: 70px;
+    height: auto;
 }
 
 /* Style des blocs de session */
